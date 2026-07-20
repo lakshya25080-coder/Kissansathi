@@ -1,0 +1,25 @@
+{
+  "name": "KisanSaathi — A Farmer's Companion",
+  "short_name": "KisanSaathi",
+  "description": "Weather updates, mandi prices, crop advisory and government schemes for farmers.",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#FAF6EC",
+  "theme_color": "#4F6B3A",
+  "orientation": "portrait",
+  "icons": [
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
